@@ -1,6 +1,6 @@
-# 🧭 NanoVNA Automated Data Acquisition Script (v2.9)
+#  NanoVNA Automated Data Acquisition Script (v2.9)
 
-## 🧩 Introduction
+##  Introduction
 
 Modern RF and microwave research often demands rapid, repeatable, and accurate acquisition of **S-parameter data** across multiple circuits. Manual data collection using a **Vector Network Analyser (VNA)** can be time-consuming, inconsistent, and susceptible to human error, especially when multiple devices or frequency ranges are involved.
 
@@ -10,7 +10,7 @@ Version **2.9** introduces important refinements that improve measurement reliab
 
 ---
 
-## 🧾 Executive Summary
+##  Executive Summary
 
 The **NanoVNA Automated Data Acquisition Script (v2.9)** is a Python-based automation utility for laboratory and research environments. It communicates directly with a connected NanoVNA to:
 
@@ -28,14 +28,14 @@ Together, these changes deliver a **robust, hands-free data acquisition workflow
 
 ---
 
-## 🚀 Overview
+##  Overview
 
 This Python script automates the process of collecting S-parameter data from a connected **NanoVNA (Vector Network Analyser)**.  
 It iterates through a predefined list of electronic circuits, applies optimal sweep ranges, averages multiple readings, and saves the resulting data in a structured format for easy review.
 
 ---
 
-### 🆕 Key Updates in Version 2.9
+###  Key Updates in Version 2.9
 
 - **900 MHz Frequency Cap**  
   All *WIDE* and optimised *HIGH* sweeps now stop at **900 MHz**, maintaining compatibility with NanoVNA hardware constraints.
@@ -45,7 +45,7 @@ It iterates through a predefined list of electronic circuits, applies optimal sw
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Intelligent Sweep Management**
   - **LOW Sweep:** 1 MHz – 30 MHz for low-frequency resonant circuits (e.g. Circuits 5 & 6).  
@@ -64,7 +64,7 @@ It iterates through a predefined list of electronic circuits, applies optimal sw
 
 ---
 
-## 💻 Prerequisites
+##  Prerequisites
 
 ### Hardware
 - A **NanoVNA** device connected to the computer via USB.
@@ -78,7 +78,7 @@ It iterates through a predefined list of electronic circuits, applies optimal sw
 
 ---
 
-## ⚙️ Configuration
+##  Configuration
 
 All primary configuration options are located at the top of the script and can be modified to suit your hardware or experimental needs.
 
@@ -107,7 +107,7 @@ CIRCUITS = [
 
 ---
 
-## ▶️ Usage
+##  Usage
 
 1. **Run the script:**
    ```bash
@@ -117,7 +117,7 @@ CIRCUITS = [
 2. **Follow on-screen prompts:**
    The script guides you through each circuit measurement:
    ```
-   ➡️ Attach input and output coax to Circuit 11: ‘400 MHz Low-Pass Filter’ (Step 11 of 20, 2-port).
+    Attach input and output coax to Circuit 11: ‘400 MHz Low-Pass Filter’ (Step 11 of 20, 2-port).
    Press Enter when ready…
    ```
 
@@ -132,11 +132,11 @@ CIRCUITS = [
 
 ---
 
-## 📂 Output Data
+##  Output Data
 
 All data are saved automatically in the `nanovna_data/` directory.
 
-### 🔹 Circuit Data Files (`.csv`)
+###  Circuit Data Files (`.csv`)
 Each circuit produces a uniquely named file, for example:
 ```
 Circuit_12_500MHz_High_Pass_Filter_c12_sweep.csv
@@ -150,7 +150,7 @@ Circuit_12_500MHz_High_Pass_Filter_c12_sweep.csv
 | `S21_real`, `S21_imag` | Averaged real and imaginary parts of S₂₁ (2-port circuits only). |
 | `S21_mag_dB`, `S21_phase_deg` | Magnitude (dB) and phase (°) of S₂₁ (2-port circuits only). |
 
-### 🔹 Summary File
+###  Summary File
 
 A single summary file is generated:
 ```
@@ -160,7 +160,7 @@ This file lists sweep parameters, circuit identifiers, and measurement details f
 
 ---
 
-## 🧰 Troubleshooting
+##  Troubleshooting
 
 | Issue | Possible Cause / Solution |
 |--------|-----------------------------|
@@ -170,7 +170,7 @@ This file lists sweep parameters, circuit identifiers, and measurement details f
 
 ---
 
-## 🧪 Recommended Workflow
+##  Recommended Workflow
 
 1. Calibrate the NanoVNA before commencing automated measurements.  
 2. Verify circuit connections prior to confirming each sweep.  
@@ -178,14 +178,14 @@ This file lists sweep parameters, circuit identifiers, and measurement details f
 
 ---
 
-## 📜 Licence
+##  Licence
 
 This project is distributed under the **MIT Licence**.  
 You are free to use, adapt, and share this script for academic, research, or educational purposes, provided that appropriate attribution is given.
 
 ---
 
-## 📘 Project Details
+##  Project Details
 
 - **Author:** K Seunarine
 - **Version:** 2.9  
