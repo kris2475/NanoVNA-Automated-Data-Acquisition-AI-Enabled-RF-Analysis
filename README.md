@@ -8,6 +8,12 @@ The **NanoVNA Automated Data Acquisition Script** was developed to address these
 
 Version **2.9** introduces important refinements that improve measurement reliability, simplify logging, and align sweep limits with NanoVNA hardware capabilities.
 
+
+
+<img src="setup_photo.jpg" alt="Hardware setup photograph" width="600" />
+
+Figure 1. Hardware setup photograph. The slave node (ATmega4808, BME688 sensor, XBee S2C, RC-WuTRX-915 wake module) is inside black enclosure. Energy harvesting (not shown) can be from Epishine OPV, miniature water turbine, TEG, etc, with supercapacitor/battery storage stage). The ESP32 serves as the master hub.
+
 ---
 
 ##  Executive Summary
